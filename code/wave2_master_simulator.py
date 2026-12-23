@@ -591,7 +591,7 @@ def main():
     sobol_100 = run_sobol_4param(theta_mtm=1.00, n_base=512, m_crn=2000)
 
     # Load Wave 1 empirical_truth.json and merge into dual-tree master_truth.json
-    emp_truth = json.load(open(TRUTH_DIR / "empirical_truth.json"))
+    emp_truth = json.load(open(TRUTH_DIR / "empirical_truth.json", encoding="utf-8"))
     master_truth = {
         "schema_version": "v3.1-master-dual-tree",
         "data_cutoff_date": "2026-12-23",
@@ -612,7 +612,7 @@ def main():
     }
 
     master_path = TRUTH_DIR / "master_truth.json"
-    with open(master_path, "w") as f:
+    with open(master_path, "w", encoding="utf-8") as f:
         json.dump(master_truth, f, indent=2)
     print(f"Saved dual-tree {master_path}")
 
@@ -697,7 +697,7 @@ def emit_latex_macros(mt):
     lines.append(f"\\newcommand{{\\sobolTauMed}}{{{sb['kendall_tau_median']:.4f}}}")
     lines.append(f"\\newcommand{{\\maxMonotoneProd}}{{{sim['monotonicity_audit']['max_w1_cet1_post_global']:.4f}}}")
 
-    with open(GEN_DIR / "generated_macros.tex", "w") as f:
+    with open(GEN_DIR / "generated_macros.tex", "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     print(f"Emitted {GEN_DIR / 'generated_macros.tex'} ({len(lines)} lines)")
 
@@ -717,7 +717,7 @@ def emit_latex_tables(mt):
             f"{sh['share_A_pct']:.0f}/{sh['share_B_pct']:.0f}/{sh['share_C_pct']:.0f} \\\\"
         )
     tab_tex = "\n".join(rows) + "\n"
-    with open(TAB_DIR / "table_21c_master_rows.tex", "w") as f:
+    with open(TAB_DIR / "table_21c_master_rows.tex", "w", encoding="utf-8") as f:
         f.write(tab_tex)
     print(f"Emitted {TAB_DIR / 'table_21c_master_rows.tex'}")
 

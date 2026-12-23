@@ -1,0 +1,220 @@
+{
+ "_provenance": {
+  "derived_from": "manuscript tables tab:sample_tiers and tab:exposure_matrix",
+  "note": "Vendored so the figure generator does not parse manuscript source. Values identical to the double-blind manuscript tables; the skipped third column of tab:sample_tiers carries '---' for Chile, Peru, Morocco and Tunisia."
+ },
+ "sample_tiers": [
+  {
+   "Country": "India",
+   "Tier": "T1",
+   "Rating": 12.0,
+   "Debt": 84.4,
+   "Alpha": 4.9,
+   "Food": 36.75,
+   "Hydro": 8.5
+  },
+  {
+   "Country": "Brazil",
+   "Tier": "T1",
+   "Rating": 10.0,
+   "Debt": 97.8,
+   "Alpha": 3.8,
+   "Food": 26.0,
+   "Hydro": 52.1
+  },
+  {
+   "Country": "Philippines",
+   "Tier": "T1",
+   "Rating": 13.0,
+   "Debt": 64.5,
+   "Alpha": 32.5,
+   "Food": 37.75,
+   "Hydro": 9.8
+  },
+  {
+   "Country": "Viet Nam",
+   "Tier": "T1",
+   "Rating": 11.0,
+   "Debt": 32.0,
+   "Alpha": 25.0,
+   "Food": 33.56,
+   "Hydro": 31.0
+  },
+  {
+   "Country": "South Africa",
+   "Tier": "T1",
+   "Rating": 10.0,
+   "Debt": 74.8,
+   "Alpha": 9.2,
+   "Food": 18.23,
+   "Hydro": 0.8
+  },
+  {
+   "Country": "Chile",
+   "Tier": "T1",
+   "Rating": 15.0,
+   "Debt": 44.5,
+   "Alpha": 34.7,
+   "Food": 22.15,
+   "Hydro": 22.2
+  },
+  {
+   "Country": "Peru",
+   "Tier": "T1",
+   "Rating": 12.0,
+   "Debt": 30.0,
+   "Alpha": 45.0,
+   "Food": 22.97,
+   "Hydro": 55.2
+  },
+  {
+   "Country": "Mexico",
+   "Tier": "T2",
+   "Rating": 12.0,
+   "Debt": 62.1,
+   "Alpha": 14.0,
+   "Food": 14.8,
+   "Hydro": 7.5
+  },
+  {
+   "Country": "Colombia",
+   "Tier": "T2",
+   "Rating": 10.0,
+   "Debt": 67.3,
+   "Alpha": 28.7,
+   "Food": 15.0,
+   "Hydro": 68.5
+  },
+  {
+   "Country": "Morocco",
+   "Tier": "T2",
+   "Rating": 11.0,
+   "Debt": 69.5,
+   "Alpha": 26.9,
+   "Food": 37.5,
+   "Hydro": 2.0
+  },
+  {
+   "Country": "Jordan",
+   "Tier": "T3",
+   "Rating": 9.0,
+   "Debt": 82.5,
+   "Alpha": 42.9,
+   "Food": 26.52,
+   "Hydro": 0.1
+  },
+  {
+   "Country": "Pakistan",
+   "Tier": "T3",
+   "Rating": 7.0,
+   "Debt": 69.7,
+   "Alpha": 31.4,
+   "Food": 34.58,
+   "Hydro": 23.1
+  },
+  {
+   "Country": "Argentina",
+   "Tier": "T3",
+   "Rating": 6.0,
+   "Debt": 73.2,
+   "Alpha": 50.5,
+   "Food": 23.0,
+   "Hydro": 16.2
+  },
+  {
+   "Country": "Ecuador",
+   "Tier": "T3",
+   "Rating": 6.0,
+   "Debt": 58.8,
+   "Alpha": 100.0,
+   "Food": 25.0,
+   "Hydro": 77.6
+  },
+  {
+   "Country": "Zambia",
+   "Tier": "T3",
+   "Rating": 6.0,
+   "Debt": 80.2,
+   "Alpha": 60.6,
+   "Food": 54.0,
+   "Hydro": 85.7
+  },
+  {
+   "Country": "Ethiopia",
+   "Tier": "T3",
+   "Rating": 5.0,
+   "Debt": 45.3,
+   "Alpha": 62.9,
+   "Food": 54.0,
+   "Hydro": 96.2
+  },
+  {
+   "Country": "Egypt",
+   "Tier": "T4",
+   "Rating": 7.0,
+   "Debt": 86.8,
+   "Alpha": 21.2,
+   "Food": 32.73,
+   "Hydro": 6.1
+  },
+  {
+   "Country": "Kenya",
+   "Tier": "T4",
+   "Rating": 7.0,
+   "Debt": 72.5,
+   "Alpha": 42.5,
+   "Food": 33.0,
+   "Hydro": 19.2
+  },
+  {
+   "Country": "Bangladesh",
+   "Tier": "T4",
+   "Rating": 8.0,
+   "Debt": 40.7,
+   "Alpha": 40.0,
+   "Food": 44.86,
+   "Hydro": 0.6
+  },
+  {
+   "Country": "Tunisia",
+   "Tier": "T4",
+   "Rating": 6.0,
+   "Debt": 86.1,
+   "Alpha": 40.0,
+   "Food": 26.2,
+   "Hydro": 0.0
+  },
+  {
+   "Country": "Ghana",
+   "Tier": "T4",
+   "Rating": 7.0,
+   "Debt": 45.0,
+   "Alpha": 43.7,
+   "Food": 42.7,
+   "Hydro": 34.8
+  }
+ ],
+ "net_energy_imports_pct": {
+  "India": 36.0,
+  "Brazil": -10.8,
+  "Philippines": 57.8,
+  "Viet Nam": 48.3,
+  "South Africa": -13.6,
+  "Chile": 61.5,
+  "Peru": 15.6,
+  "Mexico": 27.4,
+  "Colombia": -147.2,
+  "Morocco": 93.9,
+  "Jordan": 81.7,
+  "Pakistan": 30.4,
+  "Argentina": -13.9,
+  "Ecuador": -61.0,
+  "Zambia": 12.7,
+  "Ethiopia": 10.3,
+  "Egypt": 26.4,
+  "Kenya": 22.4,
+  "Bangladesh": 48.5,
+  "Tunisia": 66.0,
+  "Ghana": -5.1
+ }
+}

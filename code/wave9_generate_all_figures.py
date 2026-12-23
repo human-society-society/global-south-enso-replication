@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Wave 9: Regenerate ALL 8 Publication-Grade Figures (100% Caption-Matched Single Source of Truth)."""
-import json, math, itertools, re
+import json, math, itertools
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -45,9 +45,9 @@ def save_fig(fig, stem):
     plt.close(fig)
     print(f"Saved {stem}.pdf (+ .png)")
 
-with open(INTER_DIR / "truth" / "master_truth.json") as f:
+with open(INTER_DIR / "truth" / "master_truth.json", encoding="utf-8") as f:
     mt = json.load(f)
-with open(INTER_DIR / "truth" / "wave9_aux.json") as f:
+with open(INTER_DIR / "truth" / "wave9_aux.json", encoding="utf-8") as f:
     aux = json.load(f)
 
 countries = mt["stress_sim"]["countries"]
@@ -117,24 +117,10 @@ def make_fig1():
 # Panel B: Shapley-Owen R2 decomposition (k=5 full-coverage OLS)
 # ==============================================================================
 def make_fig2():
-    with open(INTER_DIR / "Global_South_ENSO_DoubleBlind_Paper.tex") as f:
-        tex = f.read()
-    m1 = re.search(r"\\label\{tab:sample_tiers\}.*?\\bottomrule", tex, re.DOTALL).group(0)
-    rows1 = []
-    for line in m1.splitlines():
-        if "& T" in line:
-            p = [x.strip() for x in line.split("&")]
-            rows1.append((p[0], p[1], float(p[2]), float(p[3]), float(p[4]), float(p[6]), float(p[7])))
-    m2 = re.search(r"\\label\{tab:exposure_matrix\}.*?\\bottomrule", tex, re.DOTALL).group(0)
-    eng_map = {}
-    for line in m2.splitlines():
-        if "& T" in line:
-            p = [x.strip() for x in line.split("&")]
-            nm = p[0].replace("$^*$", "")
-            eng_map[nm] = float(p[4].replace("\\%", "").replace("%", "").replace("+", ""))
-
-    df = pd.DataFrame(rows1, columns=["Country", "Tier", "Rating", "Debt", "Alpha", "Food", "Hydro"])
-    df["NetEng"] = df["Country"].map(eng_map)
+    with open(INTER_DIR / "truth" / "figure2_table_vectors.json", encoding="utf-8") as f:
+        tbl = json.load(f)
+    df = pd.DataFrame(tbl["sample_tiers"])
+    df["NetEng"] = df["Country"].map(tbl["net_energy_imports_pct"])
 
     # Panel A: LOO jackknife on k=2 OLS (Rating ~ Alpha + Debt)
     X2 = sm.add_constant(df[["Alpha", "Debt"]])

@@ -545,7 +545,7 @@ def main():
     }
 
     out_path = TRUTH_DIR / "empirical_truth.json"
-    with open(out_path, "w") as f:
+    with open(out_path, "w", encoding="utf-8") as f:
         json.dump(truth, f, indent=2)
     print(f"\nSaved audited {out_path}")
 
